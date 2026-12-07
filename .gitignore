@@ -1,0 +1,10 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+tools/voice/.tmp/
+tools/audio/.tmp/
+.DS_Store
+
+# third-party reference material (makemepulse) — kept locally, not published
+docs/interactive-experience/evidence/reference/

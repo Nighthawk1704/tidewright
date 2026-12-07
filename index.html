@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#070b14" />
+    <meta name="description" content="TIDEWRIGHT — a narrated, interactive nocturne in five tides. Wake a still sea with your hands." />
+    <title>TIDEWRIGHT — a nocturne in five tides</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <canvas id="gl" aria-hidden="true"></canvas>
+
+    <!-- THRESHOLD: loading + audio unlock gesture -->
+    <section class="threshold" id="threshold" aria-labelledby="threshold-title">
+      <div class="threshold__horizon" aria-hidden="true"><span class="threshold__load" id="load-bar"></span></div>
+      <h1 class="threshold__title" id="threshold-title">
+        <span class="wordmark" data-split>TIDEWRIGHT</span>
+        <span class="threshold__sub">a nocturne in five tides</span>
+      </h1>
+      <button class="breath" id="breath" type="button" disabled aria-describedby="breath-help">
+        <svg class="breath__ring" viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="60" cy="60" r="54" class="breath__track" />
+          <circle cx="60" cy="60" r="54" class="breath__fill" id="breath-fill" />
+        </svg>
+        <span class="breath__label" id="breath-label">Listening for the sea… <span id="load-pct">0%</span></span>
+      </button>
+      <p class="threshold__help" id="breath-help">Press and hold to breathe in · Space or Enter works too</p>
+      <p class="threshold__note">Best with sound · headphones recommended</p>
+    </section>
+
+    <!-- HUD -->
+    <header class="hud hud--top" id="hud-top" hidden>
+      <span class="hud__mark">TIDEWRIGHT</span>
+      <nav class="rail" aria-label="Tides">
+        <ol id="rail"></ol>
+      </nav>
+    </header>
+
+    <section class="card" id="card" aria-live="polite" hidden>
+      <span class="card__num" id="card-num"></span>
+      <h2 class="card__title" id="card-title"></h2>
+      <p class="card__hint" id="card-hint"></p>
+    </section>
+
+    <div class="captions" id="captions" role="status" aria-live="polite"></div>
+
+    <div class="progress" id="progress" hidden aria-hidden="true"><span id="progress-fill"></span></div>
+
+    <button class="continue" id="continue" type="button" hidden><span id="continue-label">Continue</span> <span aria-hidden="true">→</span></button>
+
+    <footer class="hud hud--bottom" id="hud-bottom" hidden>
+      <div class="sound" role="group" aria-label="Sound">
+        <button class="sound__btn" id="mute" type="button" aria-pressed="false" aria-label="Mute sound" title="Mute (M)">
+          <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        </button>
+        <label class="sound__vol"><span class="sr-only">Volume</span>
+          <input id="volume" type="range" min="0" max="1" step="0.01" value="0.85" />
+        </label>
+        <button class="pill" id="cc" type="button" aria-pressed="true" title="Captions (C)">CC</button>
+        <button class="pill" id="transcript-btn" type="button" title="Transcript (T)">Transcript</button>
+      </div>
+      <p class="hud__a11y" id="a11y-hint">Keyboard: Space acts · ←→ steer · M mute · C captions</p>
+    </footer>
+
+    <!-- ENDING -->
+    <section class="ending" id="ending" hidden aria-labelledby="ending-title">
+      <h2 class="ending__title" id="ending-title"><span class="wordmark">The sea is breathing</span></h2>
+      <dl class="ending__stats" id="ending-stats"></dl>
+      <div class="ending__actions">
+        <button class="btn" id="replay" type="button">Breathe again</button>
+        <button class="btn btn--ghost" id="transcript-btn-2" type="button">Read the transcript</button>
+      </div>
+      <p class="ending__credit">Narration voice: Kokoro-82M (Apache-2.0), synthesised locally · Score &amp; sound: generated for this piece · 2026</p>
+    </section>
+
+    <dialog class="transcript" id="transcript" aria-labelledby="transcript-title">
+      <form method="dialog"><button class="transcript__close" aria-label="Close transcript">×</button></form>
+      <h2 id="transcript-title">Transcript</h2>
+      <div id="transcript-body"></div>
+    </dialog>
+
+    <div class="cursor" id="cursor" aria-hidden="true">
+      <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" class="cursor__ring" /><circle cx="40" cy="40" r="34" class="cursor__prog" id="cursor-prog" /></svg>
+      <span class="cursor__label" id="cursor-label"></span>
+    </div>
+
+    <div class="fallback" id="fallback" hidden>
+      <p>This nocturne needs WebGL 2. Your browser could not start it — the full story is in the transcript below.</p>
+    </div>
+
+    <noscript><p class="fallback">TIDEWRIGHT is an interactive piece and needs JavaScript.</p></noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

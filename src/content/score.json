@@ -1,0 +1,11 @@
+{
+  "bpm": 64,
+  "loopSeconds": 60,
+  "key": "D dorian",
+  "stems": [
+    "breath",
+    "glass",
+    "choir",
+    "pulse"
+  ]
+}

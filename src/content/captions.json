@@ -1,0 +1,135 @@
+{
+  "voice": "Kokoro-82M / af_heart",
+  "tracks": {
+    "intro": {
+      "duration": 13.532,
+      "cues": [
+        {
+          "start": 0.25,
+          "end": 3.007,
+          "text": "Every night, the sea breathes in… and breathes out."
+        },
+        {
+          "start": 3.907,
+          "end": 8.12,
+          "text": "But tonight, the moon has forgotten its song, and the water has gone still."
+        },
+        {
+          "start": 9.02,
+          "end": 13.132,
+          "text": "You are the last apprentice of the tidewright. Let us wake it, together."
+        }
+      ]
+    },
+    "still": {
+      "duration": 6.232,
+      "cues": [
+        {
+          "start": 0.25,
+          "end": 2.829,
+          "text": "Listen. Still water remembers every touch."
+        },
+        {
+          "start": 3.629,
+          "end": 5.932,
+          "text": "Draw across the surface, and let it ring."
+        }
+      ]
+    },
+    "still_done": {
+      "duration": 2.101,
+      "cues": [
+        {
+          "start": 0.25,
+          "end": 1.901,
+          "text": "There. The sea is listening."
+        }
+      ]
+    },
+    "lanterns": {
+      "duration": 9.933,
+      "cues": [
+        {
+          "start": 0.25,
+          "end": 5.283,
+          "text": "Beneath the surface, the old lanterns are sleeping. Each one keeps a single note."
+        },
+        {
+          "start": 6.083,
+          "end": 9.633,
+          "text": "Wake them, one by one, and they will remember how to sing."
+        }
+      ]
+    },
+    "lanterns_done": {
+      "duration": 3.532,
+      "cues": [
+        {
+          "start": 0.25,
+          "end": 3.332,
+          "text": "A choir of small lights. Now the moon can hear us."
+        }
+      ]
+    },
+    "moon": {
+      "duration": 7.634,
+      "cues": [
+        {
+          "start": 0.25,
+          "end": 2.832,
+          "text": "The moon has been resting at the edge of the world."
+        },
+        {
+          "start": 3.632,
+          "end": 7.334,
+          "text": "Press and hold to lift it. Feel the tide rise to meet it."
+        }
+      ]
+    },
+    "moon_done": {
+      "duration": 1.678,
+      "cues": [
+        {
+          "start": 0.25,
+          "end": 1.478,
+          "text": "The tide is turning."
+        }
+      ]
+    },
+    "current": {
+      "duration": 7.759,
+      "cues": [
+        {
+          "start": 0.25,
+          "end": 3.033,
+          "text": "Follow the current down, to where the light is made."
+        },
+        {
+          "start": 3.833,
+          "end": 7.459,
+          "text": "Guide it gently. Everything here is moving toward the morning."
+        }
+      ]
+    },
+    "ending": {
+      "duration": 9.996,
+      "cues": [
+        {
+          "start": 0.25,
+          "end": 1.777,
+          "text": "The sea is breathing again."
+        },
+        {
+          "start": 2.677,
+          "end": 6.796,
+          "text": "Every ripple you drew, every lantern you woke, is part of its song now."
+        },
+        {
+          "start": 7.696,
+          "end": 9.796,
+          "text": "Come back, whenever the water goes still."
+        }
+      ]
+    }
+  }
+}

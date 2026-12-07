@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-05T23:00:58.023Z",
+  "viewport": "1440x900",
+  "load": {
+    "domContentLoaded": 66,
+    "loadEvent": 67,
+    "first-paint": 48,
+    "first-contentful-paint": 48,
+    "thresholdReady": 231
+  },
+  "fps": {
+    "prologue": 60,
+    "still": 60,
+    "lanterns": 60,
+    "moon": 60,
+    "current": 60,
+    "dawn": 60
+  },
+  "byType": {
+    "css": {
+      "count": 1,
+      "transferKB": 4,
+      "decodedKB": 15
+    },
+    "js": {
+      "count": 2,
+      "transferKB": 180,
+      "decodedKB": 672
+    },
+    "woff2": {
+      "count": 3,
+      "transferKB": 280,
+      "decodedKB": 279
+    },
+    "mp3": {
+      "count": 14,
+      "transferKB": 5201,
+      "decodedKB": 5197
+    },
+    "svg": {
+      "count": 2,
+      "transferKB": 1,
+      "decodedKB": 1
+    }
+  },
+  "heapMB": 16,
+  "dpr": 1,
+  "drawCalls": 1,
+  "triangles": 1,
+  "textures": 15,
+  "geometries": 18,
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)"
+}
